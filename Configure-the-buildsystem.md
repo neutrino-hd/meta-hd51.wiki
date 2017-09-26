@@ -1,6 +1,3 @@
-Setup the buildsystem
-
-
 This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop Box  
 
 
