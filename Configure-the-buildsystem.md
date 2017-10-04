@@ -25,11 +25,21 @@ This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop 
 
 * Set the config example to an export variable
 
-`export TEMPLATECONF=meta-neutrino/example`
+to build a neutrino image:
+`export TEMPLATECONF=meta-hd51/example_neutrino`
+
+or
+
+to build a kodi image:
+`export TEMPLATECONF=meta-hd51/example_kodi`
 
 * Create the folder "build-hd51" using a shellscript (the script jumps automatically into the build folder)
 
-`. ./oe-init-build-env build-hd51`
+`. ./oe-init-build-env build-hd51-neutrino`
+
+or
+
+`. ./oe-init-build-env build-hd51-kodi`
 
 * Adjust the config for your needs 
 
