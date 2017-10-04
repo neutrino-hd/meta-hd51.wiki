@@ -25,7 +25,7 @@ This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop 
 
 * Set the config example to an export variable
 
-`export TEMPLATECONF=meta-hd51/example`
+`export TEMPLATECONF=meta-neutrino/example`
 
 * Create the folder "build-hd51" using a shellscript (the script jumps automatically into the build folder)
 
