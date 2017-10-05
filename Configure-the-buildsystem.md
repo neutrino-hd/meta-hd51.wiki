@@ -15,13 +15,15 @@ This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop 
 
 `git clone -b rocko git://git.yoctoproject.org/poky`
 
-* Clone meta layer for neutrino and hd51 into the poky folder
+* Clone meta layer for neutrino, kodi and hd51 into the poky folder
 
 `cd poky`
 
 `git clone https://github.com/neutrino-hd/meta-hd51.git`
 
 `git clone https://github.com/neutrino-hd/meta-neutrino.git`
+
+`git clone https://github.com/neutrino-hd/meta-kodi.git`
 
 * Set the config example to an export variable
 
