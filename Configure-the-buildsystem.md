@@ -19,9 +19,9 @@ This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop 
 
 `cd poky`
 
-`git clone -b sumo-release https://github.com/neutrino-hd/meta-hd51.git`
+`git clone -b sumo https://github.com/neutrino-hd/meta-hd51.git`
 
-`git clone -b sumo-release https://github.com/neutrino-hd/meta-neutrino.git`
+`git clone -b sumo https://github.com/neutrino-hd/meta-neutrino.git`
 
 `git clone https://github.com/neutrino-hd/meta-kodi.git`
 
