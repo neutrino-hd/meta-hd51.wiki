@@ -32,7 +32,7 @@ to build a neutrino image:
 
 `. ./oe-init-build-env build-hd51`
 
-* Adjust the config for your needs 
+* Adjust the config to your needs 
 
 `gedit conf/local.conf`
 
