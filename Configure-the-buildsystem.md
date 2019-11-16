@@ -23,6 +23,8 @@ This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop 
 
 `git clone -b zeus https://github.com/neutrino-hd/meta-neutrino.git`
 
+`git clone -b zeus https://github.com/meta-qt5/meta-qt5.git`
+
 * Set the config example to an export variable
 
 to build a neutrino image:
