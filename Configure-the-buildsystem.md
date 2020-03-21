@@ -3,7 +3,7 @@ This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop 
 
 * Install needed packages for Ubuntu
 
-`sudo apt-get install git make gcc gcc-9-multilib ++ diffstat texinfo chrpath libsdl2-dev gawk subversion libxml2-utils`
+`sudo apt-get install git make gcc g++-9-multilib diffstat texinfo chrpath libsdl2-dev gawk subversion libxml2-utils`
 
 * Create a folder for the buildsystem inside your home folder
 
