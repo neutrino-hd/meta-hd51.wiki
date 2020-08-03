@@ -3,7 +3,7 @@ This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop 
 
 * Install needed packages for Ubuntu
 
-`sudo apt-get install git make gcc g++-9-multilib diffstat texinfo chrpath libsdl2-dev gawk subversion libxml2-utils`
+`sudo apt-get install git make gcc g++-10-multilib diffstat texinfo chrpath libsdl2-dev gawk subversion libxml2-utils`
 
 * Create a folder for the buildsystem inside your home folder
 
@@ -13,17 +13,17 @@ This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop 
 
 `cd ~/yocto`
 
-`git clone -b zeus git://git.yoctoproject.org/poky`
+`git clone -b dunfell git://git.yoctoproject.org/poky`
 
 * Clone meta layers for neutrino and hd51 into the poky folder
 
 `cd poky`
 
-`git clone -b zeus https://github.com/neutrino-hd/meta-hd51.git`
+`git clone -b dunfell https://github.com/neutrino-hd/meta-hd51.git`
 
-`git clone -b zeus https://github.com/neutrino-hd/meta-neutrino.git`
+`git clone -b dunfell https://github.com/neutrino-hd/meta-neutrino.git`
 
-`git clone -b zeus https://github.com/meta-qt5/meta-qt5.git`
+`git clone -b dunfell https://github.com/meta-qt5/meta-qt5.git`
 
 * Set the config example to an export variable
 
